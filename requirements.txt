@@ -1,0 +1,7 @@
+streamlit
+pymupdf
+tiktoken
+sentence-transformers
+qdrant-client
+groq
+python-dotenv
